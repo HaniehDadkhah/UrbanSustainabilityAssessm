@@ -1,0 +1,6 @@
+class,jenks_refit,jenks_canonical,quantile,equal_interval
+I0,6195,6138,3605,15383
+I1,6652,6662,3604,2463
+I2,3522,3538,3605,159
+I3,1351,1367,3604,12
+I4,303,318,3605,6

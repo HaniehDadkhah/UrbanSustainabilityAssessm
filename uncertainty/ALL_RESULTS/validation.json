@@ -1,0 +1,8 @@
+{
+  "n": 18023,
+  "bias_mm_yr": 0.045,
+  "rmse_mm_yr": 1.121,
+  "pearson_r": 0.783,
+  "pct_within_one_class": 97.0,
+  "published": "bias +0.04 mm/yr, RMSE 1.12, r = 0.78, 97.0% within one class"
+}

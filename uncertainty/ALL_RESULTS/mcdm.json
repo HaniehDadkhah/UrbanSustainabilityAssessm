@@ -1,0 +1,16 @@
+{
+  "spearman_vs_topsis": {
+    "SAW": 0.891,
+    "equal_weights": 0.818,
+    "VIKOR": 0.745,
+    "WASPAS": 0.539
+  },
+  "leave_one_out": {
+    "rho_min": 0.833,
+    "rho_mean": 0.965,
+    "rho_max": 1.0,
+    "top_zone_stays_1": "10/10",
+    "bottom_zone_stays_last": "9/10"
+  },
+  "published": "SAW 0.89, VIKOR 0.75, WASPAS 0.54; LOO mean 0.97, top 10/10, bottom 9/10"
+}

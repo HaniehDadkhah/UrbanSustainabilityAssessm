@@ -1,0 +1,11 @@
+{
+  "sigma_mm_yr": 1.12,
+  "N": 2000,
+  "seed": 7,
+  "baseline_matches_published_ranking": true,
+  "spearman_mean": 1.0,
+  "spearman_min": 1.0,
+  "top_zone": "Del Mare",
+  "pct_runs_top_zone_rank1": 100.0,
+  "published": "rho >= 0.99 in every run; top zone rank 1 in 100% of runs"
+}

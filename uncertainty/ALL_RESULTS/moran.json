@@ -1,0 +1,18 @@
+{
+  "VEL_mm_yr": {
+    "I": 0.796,
+    "p_sim": 0.001,
+    "n": 18023
+  },
+  "vulnerability": {
+    "I": 0.655,
+    "p_sim": 0.001,
+    "n": 18023
+  },
+  "damage_eur": {
+    "I": 0.692,
+    "p_sim": 0.001,
+    "n": 17882
+  },
+  "published": "I = 0.80 (velocity), 0.66 (vulnerability), 0.69 (damage); all p = 0.001"
+}

@@ -1,0 +1,13 @@
+{
+  "critic_weights": {
+    "SocioDigital_SDG4_9": 0.226,
+    "HousingVacancy_SDG11": 0.172,
+    "DegradedLand_SDG15": 0.282,
+    "FloodExposure_SDG11_5": 0.167,
+    "BuildingDamage": 0.152
+  },
+  "spearman_critic_vs_equal": 0.818,
+  "top_zone_stable": true,
+  "bottom_zone_stable": true,
+  "published": "rho(CRITIC, equal) = 0.82; top & bottom zones stable"
+}

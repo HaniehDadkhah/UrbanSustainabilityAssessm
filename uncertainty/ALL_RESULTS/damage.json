@@ -1,0 +1,10 @@
+{
+  "total_eur_M": {
+    "linear": 6.1,
+    "convex": 2.45,
+    "logistic": 4.44
+  },
+  "spearman_linear_vs_convex": 0.939,
+  "spearman_linear_vs_logistic": 0.988,
+  "published": "totals 6.10M / 2.45M / 4.44M EUR; rank rho = 0.94"
+}

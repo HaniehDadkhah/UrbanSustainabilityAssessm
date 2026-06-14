@@ -1,0 +1,35 @@
+{
+  "jenks_refit": [
+    6195,
+    6652,
+    3522,
+    1351,
+    303
+  ],
+  "jenks_canonical_edges": [
+    6138,
+    6662,
+    3538,
+    1367,
+    318
+  ],
+  "quantile": [
+    3605,
+    3604,
+    3605,
+    3604,
+    3605
+  ],
+  "equal_interval": [
+    15383,
+    2463,
+    159,
+    12,
+    6
+  ],
+  "severest_jenks_vs_equal": [
+    318,
+    6
+  ],
+  "published": "Jenks counts 6092/6669/3574/1372/319; equal-interval severest class = 6"
+}

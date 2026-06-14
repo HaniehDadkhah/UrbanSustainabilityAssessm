@@ -1,0 +1,11 @@
+Zone,CRISP_score,CRISP_rank,sdg_only_rank,damage_only_rank,shift_dmg_to_integrated
+Del Mare,0.5652,1,1,1,0
+Darsena,0.4801,2,2,5,3
+Centro Urbano,0.4614,3,3,3,0
+Castiglione,0.4497,4,4,4,0
+Roncalceci,0.4424,5,5,9,4
+Sant'Alberto,0.4036,6,6,8,2
+Mezzano,0.3614,7,7,6,-1
+San Pietro in Vincoli,0.3377,8,8,10,2
+Piangipane,0.3373,9,9,7,-2
+Ravenna Sud,0.2361,10,10,2,-8
